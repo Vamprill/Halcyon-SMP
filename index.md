@@ -1,35 +1,56 @@
 ---
-title: Home
+title: The Halcyon Wiki
 layout: home
+nav_exclude: true
 ---
 
-This is a *bare-minimum* template to create a Jekyll site that uses the [Just the Docs] theme. You can easily set the created site to be published on [GitHub Pages] – the [README] file explains how to do that, along with other details.
+# HALCYON
 
-If [Jekyll] is installed on your computer, you can also build and preview the created site *locally*. This lets you test changes before committing them, and avoids waiting for GitHub Pages.[^1] And you will be able to deploy your local build to a different platform than GitHub Pages.
+*The official Halcyon SMP Wiki.*
 
-More specifically, the created site:
+---
 
-- uses a gem-based approach, i.e. uses a `Gemfile` and loads the `just-the-docs` gem
-- uses the [GitHub Pages / Actions workflow] to build and publish the site on GitHub Pages
+> *All land has its histories. Every history has its secrets. And every story leaves something behind.*
 
-Other than that, you're free to customize sites that you create with this template, however you like. You can easily change the versions of `just-the-docs` and Jekyll it uses, as well as adding further plugins.
+Welcome to the **Halcyon Wiki**, a collection of records documenting the world of Halcyon.
 
-[Browse our documentation][Just the Docs] to learn more about how to use this theme.
+Here you will find accounts of documented happenings from across Halcyon. From the Cohorts who inhabit it, the entities that own it, to the monsters across the lands, this is where the details of the world are brought together.
 
-To get started with creating a site, simply:
+---
 
-1. click "[use this template]" to create a GitHub repository
-2. go to Settings > Pages > Build and deployment > Source, and select GitHub Actions
+## THE WORLD OF HALCYON
 
-If you want to maintain your docs in the `docs` directory of an existing project repo, see [Hosting your docs from an existing project repo](https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md#hosting-your-docs-from-an-existing-project-repo) in the template README.
+A collection of records, gathered and preserved.
 
-----
+### I. The Bellator Characters
 
-[^1]: [It can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll#creating-your-site).
+The entities of Halcyon. Little is known about their nature, origins or purpose, and not all are known to exist. What little information has been gathered is documented here.
 
-[Just the Docs]: https://just-the-docs.github.io/just-the-docs/
-[GitHub Pages]: https://docs.github.com/en/pages
-[README]: https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md
-[Jekyll]: https://jekyllrb.com
-[GitHub Pages / Actions workflow]: https://github.blog/changelog/2022-07-27-github-pages-custom-github-actions-workflows-beta/
-[use this template]: https://github.com/just-the-docs/just-the-docs-template/generate
+[Browse the Bellators →](characters/)
+
+### II. Locations
+
+Records of biomes, environments, regions and notable places throughout the world.
+
+[Explore the locations →](locations/)
+
+### III. History
+
+What came before. Discover the events, conditions and history of Halcyon before its lands became habitable.
+
+[Browse history →](history/)
+
+### IV. History
+
+Historical accounts, significant events, timelines and records of the past.
+
+[Explore the history →](history/)
+
+### IV. Artefacts
+
+The Base Runes and other artefacts of significance found within Halcyon. Their properties, origins and purpose.
+
+[Browse artefacts →](artefacts/)
+
+---
+
