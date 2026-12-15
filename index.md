@@ -1,12 +1,16 @@
 ---
-title: The Halcyon Wiki
+title: Home
 layout: home
 nav_exclude: true
 ---
 
-# HALCYON
-
-*The official Halcyon SMP Wiki.*
+<div class="halcyon-banner">
+  <div class="halcyon-banner-overlay">
+    <span class="halcyon-banner-subtitle">A WORLD WAITING TO BE UNCOVERED</span>
+    <h1>HALCYON</h1>
+    <span class="halcyon-banner-caption">THE OFFICIAL WIKI</span>
+  </div>
+</div>
 
 ---
 
@@ -18,7 +22,7 @@ Here you will find accounts of documented happenings from across Halcyon. From t
 
 ---
 
-## THE WORLD OF HALCYON
+##  EXPLORE HALCYON
 
 A collection of records, gathered and preserved.
 
