@@ -1,314 +1,343 @@
-/* =========================================================
-   HALCYON — GOTHIC EDITORIAL THEME
-   Dark fantasy / antique parchment / illustrated archive
-   ========================================================= */
-
-/* COLOUR PALETTE */
+/* =====================================================
+   HALCYON — CUSTOM EDITORIAL WEBSITE
+   ===================================================== */
 
 :root {
-  --hc-black: #100f0e;
-  --hc-dark: #191714;
-  --hc-panel: #211e19;
-  --hc-paper: #d4c5a5;
-  --hc-paper-light: #e3d6ba;
-  --hc-paper-dark: #b9a783;
-  --hc-ink: #30271e;
-  --hc-muted: #796b54;
-  --hc-gold: #a68b5c;
-  --hc-red: #713b35;
-  --hc-border: rgba(166, 139, 92, 0.45);
+  --paper: #d5c5a3;
+  --paper-light: #e5d8bd;
+  --ink: #292117;
+  --gold: #a68b60;
+  --muted: #8e8069;
+  --dark: #100f0e;
+  --red: #70413a;
 }
 
-/* =========================================================
-   GLOBAL BACKGROUND
-   ========================================================= */
+/* PAGE BACKGROUND */
 
-html {
-  background: var(--hc-black);
-}
-
+html,
 body {
-  background:
-    radial-gradient(ellipse at 50% 0%, #30291f 0%, transparent 55%),
-    linear-gradient(135deg, #100f0e, #1d1915 50%, #100f0e);
-  color: var(--hc-paper);
+  min-height: 100%;
+  background-color: #100f0e;
+}
+
+body.halcyon-site {
+  margin: 0;
+  padding: 45px 20px;
+  color: var(--paper);
   font-family: Georgia, "Times New Roman", serif;
+  background-image:
+    linear-gradient(rgba(10, 9, 8, .58), rgba(10, 9, 8, .78)),
+    url("https://i.postimg.cc/Xvkqjj8N/halcyon-bakcrounds.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
-/* =========================================================
-   HEADER
-   ========================================================= */
+/* HIDE THE DOCUMENTATION THEME ELEMENTS */
 
-.site-header {
-  background: #151310;
-  border-bottom: 1px solid var(--hc-border);
+body.halcyon-site .side-bar,
+body.halcyon-site .site-header,
+body.halcyon-site .site-footer,
+body.halcyon-site .main-header,
+body.halcyon-site .search-overlay,
+body.halcyon-site .breadcrumb-nav {
+  display: none !important;
 }
 
-.site-title {
-  color: var(--hc-paper-light) !important;
-  font-family: Georgia, serif;
-  font-size: 1.15rem;
-  letter-spacing: 0.17em;
-  text-transform: uppercase;
-}
+/* MAIN FRAME */
 
-.site-header a {
-  color: var(--hc-paper) !important;
-}
-
-/* =========================================================
-   SIDEBAR NAVIGATION
-   ========================================================= */
-
-.side-bar {
-  background: #151310;
-  border-right: 1px solid var(--hc-border);
-}
-
-.side-bar,
-.side-bar a {
-  font-family: Georgia, serif;
-}
-
-.nav-list-link {
-  color: #b9aa8c !important;
-  letter-spacing: 0.025em;
-  transition: color 0.2s ease, background 0.2s ease;
-}
-
-.nav-list-link:hover,
-.nav-list-link.active {
-  color: #e1c28b !important;
-  background: rgba(166, 139, 92, 0.12);
-  border-left: 2px solid var(--hc-gold);
-}
-
-.nav-list .nav-list-item {
-  border-bottom: 1px solid rgba(166, 139, 92, 0.08);
-}
-
-/* =========================================================
-   SEARCH
-   ========================================================= */
-
-.search-input {
-  background: #211e19 !important;
-  border: 1px solid var(--hc-border) !important;
-  color: var(--hc-paper-light) !important;
-  font-family: Georgia, serif;
-}
-
-.search-input::placeholder {
-  color: #94846b;
-}
-
-/* =========================================================
-   MAIN CONTENT — PARCHMENT
-   ========================================================= */
-
-.main {
-  background: transparent;
-}
-
-.main-content {
+.halcyon-frame {
   position: relative;
-  max-width: 1100px;
-  margin: 2rem auto;
-  padding: clamp(2rem, 5vw, 4.5rem);
-  color: var(--hc-ink);
-
-  background:
-    radial-gradient(ellipse at 15% 10%,
-      rgba(255,255,255,0.30), transparent 42%),
-    radial-gradient(ellipse at 90% 85%,
-      rgba(105,73,39,0.13), transparent 45%),
-    linear-gradient(135deg,
-      var(--hc-paper-light),
-      var(--hc-paper) 48%,
-      var(--hc-paper-dark));
-
-  border: 1px solid #90784f;
-
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  background: #171511;
+  border: 1px solid rgba(177, 148, 99, .55);
   box-shadow:
-    0 0 0 5px rgba(12, 11, 10, 0.8),
-    0 0 0 6px rgba(166, 139, 92, 0.22),
-    0 20px 60px rgba(0, 0, 0, 0.55);
+    0 0 0 7px rgba(0, 0, 0, .45),
+    0 25px 80px rgba(0, 0, 0, .8);
 }
 
-/* Inner decorative frame */
+/* PAPER HEADER */
 
-.main-content::before {
+.halcyon-header {
+  position: relative;
+  min-height: 265px;
+  padding: 55px 25px 45px;
+  box-sizing: border-box;
+  text-align: center;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(218, 202, 169, .76), rgba(197, 177, 139, .78)),
+    url("https://i.postimg.cc/Xvkqjj8N/halcyon-bakcrounds.jpg");
+  background-size: cover;
+  background-position: center 40%;
+  border-bottom: 1px solid var(--gold);
+}
+
+.halcyon-header::before {
   content: "";
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(92, 67, 37, 0.25);
+  border: 1px solid rgba(65, 47, 28, .38);
   pointer-events: none;
 }
 
-/* =========================================================
-   TYPOGRAPHY
-   ========================================================= */
+.halcyon-header-credit,
+.halcyon-header-small,
+.halcyon-header-subtitle {
+  position: relative;
+  z-index: 1;
+  display: block;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
 
-.main-content h1,
-.main-content h2,
-.main-content h3,
-.main-content h4 {
-  color: #35291e;
-  font-family: Georgia, "Times New Roman", serif;
+.halcyon-header-credit {
+  font-size: 10px;
+  margin-bottom: 28px;
+}
+
+.halcyon-header-small {
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.halcyon-header h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #302419;
+  font-size: clamp(55px, 10vw, 105px);
+  line-height: 1;
   font-weight: normal;
-}
-
-.main-content h1 {
-  font-size: clamp(2.3rem, 5vw, 3.6rem);
-  letter-spacing: 0.10em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  border-bottom: 1px solid var(--hc-gold);
-  padding-bottom: 1.2rem;
+  text-shadow: 1px 2px rgba(255, 255, 255, .22);
 }
 
-.main-content h2 {
-  font-size: 1.7rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  border-bottom: 1px solid rgba(80, 55, 30, 0.35);
-  padding-bottom: 0.8rem;
-  margin-top: 3rem;
+.halcyon-header-subtitle {
+  margin-top: 17px;
+  font-size: 9px;
 }
 
-.main-content h3 {
-  font-size: 1.35rem;
-  letter-spacing: 0.04em;
-  border-bottom: 1px solid rgba(80, 55, 30, 0.2);
-  padding-bottom: 0.5rem;
-  margin-top: 2rem;
+/* HORIZONTAL NAVIGATION */
+
+.halcyon-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  min-height: 58px;
+  background: #171511;
+  border-bottom: 1px solid rgba(166, 139, 92, .5);
 }
 
-.main-content p {
-  line-height: 1.85;
-}
-
-.main-content strong {
-  color: #493323;
-}
-
-/* =========================================================
-   LINKS
-   ========================================================= */
-
-.main-content a {
-  color: #713b35;
+.halcyon-navigation a {
+  display: block;
+  padding: 20px 25px;
+  color: #c8b895;
   text-decoration: none;
-  border-bottom: 1px solid rgba(113, 59, 53, 0.4);
-  transition: color 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: 10px;
+  border: 0;
+  transition: .2s ease;
 }
 
-.main-content a:hover {
-  color: #a34e3e;
+.halcyon-navigation a + a {
+  border-left: 1px solid rgba(166, 139, 92, .25);
 }
 
-/* =========================================================
-   QUOTATIONS
-   ========================================================= */
+.halcyon-navigation a:hover {
+  color: #fff0ce;
+  background: rgba(166, 139, 92, .12);
+}
 
-.main-content blockquote {
-  margin: 2rem 0;
-  padding: 1.5rem 2rem;
-  background: rgba(80, 55, 30, 0.06);
-  border-left: 2px solid var(--hc-red);
-  color: #63513c;
+/* MAIN TWO-COLUMN SECTION */
+
+.halcyon-main {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  min-height: 490px;
+  background:
+    radial-gradient(ellipse at 10% 10%, #29251e, transparent 65%),
+    #1b1915;
+}
+
+/* LEFT ARTWORK */
+
+.halcyon-artwork {
+  position: relative;
+  min-height: 490px;
+  padding: 28px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(166, 139, 92, .3);
+}
+
+.halcyon-artwork-placeholder {
+  display: flex;
+  height: 100%;
+  min-height: 430px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #b9a47e;
+  text-align: center;
+  background:
+    linear-gradient(rgba(14, 13, 11, .25), rgba(14, 13, 11, .75)),
+    url("https://i.postimg.cc/Xvkqjj8N/halcyon-bakcrounds.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(166, 139, 92, .4);
+  box-shadow: inset 0 0 45px rgba(0, 0, 0, .65);
+}
+
+.halcyon-artwork-placeholder span {
+  font-size: 34px;
+  letter-spacing: .2em;
+}
+
+.halcyon-artwork-placeholder small {
+  font-size: 9px;
+  letter-spacing: .18em;
+}
+
+/* RIGHT INFORMATION PANEL */
+
+.halcyon-information {
+  padding: 48px 42px;
+  color: #c8bda6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.halcyon-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 24px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgba(166, 139, 92, .4);
+}
+
+.halcyon-number {
+  color: #ad9161;
+  font-size: 43px;
   font-style: italic;
 }
 
-/* =========================================================
-   TABLES
-   ========================================================= */
-
-.main-content table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 2rem 0;
-  background: rgba(255,255,255,0.08);
+.halcyon-section-heading h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #e0d1b2;
+  font-size: 24px;
+  font-weight: normal;
 }
 
-.main-content th {
-  background: #393027;
-  color: var(--hc-paper-light);
-  font-weight: normal;
-  letter-spacing: 0.08em;
+.halcyon-subheading {
+  color: #9d8b6e;
+  font-size: 10px;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
 
-.main-content td,
-.main-content th {
-  padding: 0.9rem 1rem;
-  border: 1px solid rgba(80, 55, 30, 0.3);
+/* CONTENT INSIDE THE RIGHT PANEL */
+
+.halcyon-information h1,
+.halcyon-information h2,
+.halcyon-information h3,
+.halcyon-information h4 {
+  color: #e0d1b2;
+  font-weight: normal;
 }
 
-.main-content tr:nth-child(even) {
-  background: rgba(80, 55, 30, 0.045);
+.halcyon-information h2 {
+  margin-top: 35px;
+  font-size: 20px;
+  letter-spacing: .08em;
 }
 
-/* =========================================================
-   BUTTONS
-   ========================================================= */
-
-.btn {
-  background: #30251d !important;
-  color: var(--hc-paper-light) !important;
-  border: 1px solid var(--hc-gold) !important;
-  border-radius: 0 !important;
-  letter-spacing: 0.06em;
+.halcyon-information h3 {
+  margin-top: 27px;
+  font-size: 16px;
+  letter-spacing: .06em;
 }
 
-.btn:hover {
-  background: var(--hc-red) !important;
+.halcyon-information p {
+  color: #c2b69f;
 }
 
-/* =========================================================
-   FOOTER
-   ========================================================= */
-
-.site-footer {
-  color: #9b8c72;
-  border-top: 1px solid var(--hc-border);
+.halcyon-information a {
+  color: #c7a979;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(199, 169, 121, .4);
 }
 
-/* =========================================================
-   SCROLLBAR
-   ========================================================= */
-
-::-webkit-scrollbar {
-  width: 9px;
+.halcyon-information a:hover {
+  color: #f0d9ae;
 }
 
-::-webkit-scrollbar-track {
-  background: #100f0e;
+.halcyon-information blockquote {
+  margin: 25px 0;
+  padding: 15px 20px;
+  border-left: 2px solid var(--gold);
+  color: #b7a78b;
+  background: rgba(0, 0, 0, .15);
 }
 
-::-webkit-scrollbar-thumb {
-  background: #65543b;
+/* FOOTER */
+
+.halcyon-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 23px 35px;
+  color: #9d8b6e;
+  background: #11100e;
+  border-top: 1px solid rgba(166, 139, 92, .4);
+  font-size: 9px;
+  letter-spacing: .2em;
 }
 
-/* =========================================================
-   RESPONSIVE DESIGN
-   ========================================================= */
+/* MOBILE */
 
-@media (max-width: 800px) {
-  .main-content {
-    margin: 1rem;
-    padding: 2rem 1.5rem;
+@media (max-width: 760px) {
+  body.halcyon-site {
+    padding: 10px;
   }
 
-  .main-content::before {
-    inset: 7px;
+  .halcyon-header {
+    min-height: 220px;
+    padding: 50px 15px;
   }
 
-  .main-content h1 {
-    font-size: 2rem;
+  .halcyon-navigation a {
+    padding: 15px 12px;
+    font-size: 9px;
   }
 
-  .main-content table {
-    display: block;
-    overflow-x: auto;
+  .halcyon-main {
+    grid-template-columns: 1fr;
+  }
+
+  .halcyon-artwork {
+    min-height: 300px;
+    border-right: 0;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .halcyon-artwork-placeholder {
+    min-height: 280px;
+  }
+
+  .halcyon-information {
+    padding: 30px 24px;
   }
 }
