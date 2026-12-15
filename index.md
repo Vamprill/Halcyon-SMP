@@ -1,6 +1,5 @@
 <div class="halcyon-banner">
   <div class="halcyon-banner-overlay">
-    <span class="halcyon-banner-subtitle">A WORLD WAITING TO BE UNCOVERED</span>
     <h1>HALCYON</h1>
     <span class="halcyon-banner-caption">THE OFFICIAL WIKI</span>
   </div>
@@ -8,7 +7,7 @@
 
 ---
 
-> *All land has its histories. Every history has its secrets. And every story leaves something behind.*
+> *All land has its histories. And every story leaves something behind.*
 
 Welcome to the **Halcyon Wiki**, a collection of records documenting the world of Halcyon.
 
