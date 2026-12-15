@@ -1,278 +1,314 @@
+/* =========================================================
+   HALCYON — GOTHIC EDITORIAL THEME
+   Dark fantasy / antique parchment / illustrated archive
+   ========================================================= */
 
-/* ==========================================
-   HALCYON — GOTHIC ARCHIVE
-   Main visual foundation
-   ========================================== */
+/* COLOUR PALETTE */
 
 :root {
-  --halcyon-ink: #171513;
-  --halcyon-dark: #211c19;
-  --halcyon-stone: #302923;
-  --halcyon-paper: #d2c09b;
-  --halcyon-paper-light: #e2d3b4;
-  --halcyon-gold: #a58a58;
-  --halcyon-red: #71332f;
-  --halcyon-text: #30271e;
+  --hc-black: #100f0e;
+  --hc-dark: #191714;
+  --hc-panel: #211e19;
+  --hc-paper: #d4c5a5;
+  --hc-paper-light: #e3d6ba;
+  --hc-paper-dark: #b9a783;
+  --hc-ink: #30271e;
+  --hc-muted: #796b54;
+  --hc-gold: #a68b5c;
+  --hc-red: #713b35;
+  --hc-border: rgba(166, 139, 92, 0.45);
 }
 
-/* Main website */
+/* =========================================================
+   GLOBAL BACKGROUND
+   ========================================================= */
+
+html {
+  background: var(--hc-black);
+}
 
 body {
-  background-color: var(--halcyon-ink);
-  color: #d2c5ad;
+  background:
+    radial-gradient(ellipse at 50% 0%, #30291f 0%, transparent 55%),
+    linear-gradient(135deg, #100f0e, #1d1915 50%, #100f0e);
+  color: var(--hc-paper);
   font-family: Georgia, "Times New Roman", serif;
 }
 
-/* Main content */
+/* =========================================================
+   HEADER
+   ========================================================= */
 
-.main-content {
-  color: var(--halcyon-text);
-  background-color: var(--halcyon-paper);
-  background-image:
-    linear-gradient(
-      rgba(210, 192, 155, 0.94),
-      rgba(210, 192, 155, 0.94)
-    );
-  box-shadow: 0 0 35px rgba(0, 0, 0, 0.55);
-  padding: 3rem;
-}
-
-/* Headings */
-
-.main-content h1,
-.main-content h2,
-.main-content h3 {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #302319;
-  letter-spacing: 0.04em;
-}
-
-.main-content h1 {
-  font-size: 2.6rem;
-  border-bottom: 1px solid var(--halcyon-gold);
-  padding-bottom: 1rem;
-}
-
-.main-content h2 {
-  border-bottom: 1px solid rgba(80, 55, 30, 0.35);
-  padding-bottom: 0.5rem;
-  margin-top: 2.5rem;
-}
-
-/* Sidebar */
-
-.side-bar {
-  background-color: #191613;
-  border-right: 1px solid #594832;
+.site-header {
+  background: #151310;
+  border-bottom: 1px solid var(--hc-border);
 }
 
 .site-title {
-  color: #c7ad7b !important;
+  color: var(--hc-paper-light) !important;
   font-family: Georgia, serif;
-  letter-spacing: 0.12em;
+  font-size: 1.15rem;
+  letter-spacing: 0.17em;
   text-transform: uppercase;
 }
 
-.nav-list-link {
-  color: #c7b99f !important;
+.site-header a {
+  color: var(--hc-paper) !important;
+}
+
+/* =========================================================
+   SIDEBAR NAVIGATION
+   ========================================================= */
+
+.side-bar {
+  background: #151310;
+  border-right: 1px solid var(--hc-border);
+}
+
+.side-bar,
+.side-bar a {
   font-family: Georgia, serif;
+}
+
+.nav-list-link {
+  color: #b9aa8c !important;
+  letter-spacing: 0.025em;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
 .nav-list-link:hover,
 .nav-list-link.active {
-  color: #d2ae70 !important;
-  background-color: #302720;
+  color: #e1c28b !important;
+  background: rgba(166, 139, 92, 0.12);
+  border-left: 2px solid var(--hc-gold);
 }
 
-/* Header */
-
-.site-header {
-  background-color: #191613;
-  border-bottom: 1px solid #594832;
+.nav-list .nav-list-item {
+  border-bottom: 1px solid rgba(166, 139, 92, 0.08);
 }
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
 
 .search-input {
-  background-color: #29231e !important;
-  color: #e0d1b6 !important;
-  border: 1px solid #594832 !important;
+  background: #211e19 !important;
+  border: 1px solid var(--hc-border) !important;
+  color: var(--hc-paper-light) !important;
+  font-family: Georgia, serif;
 }
 
-/* Links */
+.search-input::placeholder {
+  color: #94846b;
+}
+
+/* =========================================================
+   MAIN CONTENT — PARCHMENT
+   ========================================================= */
+
+.main {
+  background: transparent;
+}
+
+.main-content {
+  position: relative;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: clamp(2rem, 5vw, 4.5rem);
+  color: var(--hc-ink);
+
+  background:
+    radial-gradient(ellipse at 15% 10%,
+      rgba(255,255,255,0.30), transparent 42%),
+    radial-gradient(ellipse at 90% 85%,
+      rgba(105,73,39,0.13), transparent 45%),
+    linear-gradient(135deg,
+      var(--hc-paper-light),
+      var(--hc-paper) 48%,
+      var(--hc-paper-dark));
+
+  border: 1px solid #90784f;
+
+  box-shadow:
+    0 0 0 5px rgba(12, 11, 10, 0.8),
+    0 0 0 6px rgba(166, 139, 92, 0.22),
+    0 20px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Inner decorative frame */
+
+.main-content::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(92, 67, 37, 0.25);
+  pointer-events: none;
+}
+
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  color: #35291e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+}
+
+.main-content h1 {
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--hc-gold);
+  padding-bottom: 1.2rem;
+}
+
+.main-content h2 {
+  font-size: 1.7rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(80, 55, 30, 0.35);
+  padding-bottom: 0.8rem;
+  margin-top: 3rem;
+}
+
+.main-content h3 {
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid rgba(80, 55, 30, 0.2);
+  padding-bottom: 0.5rem;
+  margin-top: 2rem;
+}
+
+.main-content p {
+  line-height: 1.85;
+}
+
+.main-content strong {
+  color: #493323;
+}
+
+/* =========================================================
+   LINKS
+   ========================================================= */
 
 .main-content a {
-  color: #71332f;
+  color: #713b35;
   text-decoration: none;
-  border-bottom: 1px solid rgba(113, 51, 47, 0.35);
+  border-bottom: 1px solid rgba(113, 59, 53, 0.4);
+  transition: color 0.2s ease;
 }
 
 .main-content a:hover {
-  color: #a04b3e;
+  color: #a34e3e;
 }
 
-/* Tables */
+/* =========================================================
+   QUOTATIONS
+   ========================================================= */
+
+.main-content blockquote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  background: rgba(80, 55, 30, 0.06);
+  border-left: 2px solid var(--hc-red);
+  color: #63513c;
+  font-style: italic;
+}
+
+/* =========================================================
+   TABLES
+   ========================================================= */
 
 .main-content table {
-  border-collapse: collapse;
   width: 100%;
-  background: rgba(65, 45, 27, 0.05);
+  border-collapse: collapse;
+  margin: 2rem 0;
+  background: rgba(255,255,255,0.08);
 }
 
 .main-content th {
-  background-color: #403126;
-  color: #e0d1b6;
+  background: #393027;
+  color: var(--hc-paper-light);
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .main-content td,
 .main-content th {
-  border: 1px solid rgba(80, 55, 30, 0.4);
-  padding: 0.8rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(80, 55, 30, 0.3);
 }
 
-/* Blockquotes */
-
-.main-content blockquote {
-  border-left: 3px solid var(--halcyon-red);
-  background: rgba(80, 50, 35, 0.08);
-  padding: 1rem 1.5rem;
-  font-style: italic;
+.main-content tr:nth-child(even) {
+  background: rgba(80, 55, 30, 0.045);
 }
 
-/* Buttons */
+/* =========================================================
+   BUTTONS
+   ========================================================= */
 
 .btn {
-  background-color: #30251d !important;
-  color: #d2c09b !important;
-  border: 1px solid #a58a58 !important;
+  background: #30251d !important;
+  color: var(--hc-paper-light) !important;
+  border: 1px solid var(--hc-gold) !important;
+  border-radius: 0 !important;
+  letter-spacing: 0.06em;
 }
 
 .btn:hover {
-  background-color: #71332f !important;
+  background: var(--hc-red) !important;
 }
 
-/* Scrollbar */
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+  color: #9b8c72;
+  border-top: 1px solid var(--hc-border);
+}
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
 
 ::-webkit-scrollbar {
   width: 9px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #171513;
+  background: #100f0e;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #65513a;
-  border-radius: 2px;
+  background: #65543b;
 }
 
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
 
-/* ==========================================
-   HALCYON — HOMEPAGE DESIGN
-   ========================================== */
+@media (max-width: 800px) {
+  .main-content {
+    margin: 1rem;
+    padding: 2rem 1.5rem;
+  }
 
-/* Give the homepage its own proportions */
+  .main-content::before {
+    inset: 7px;
+  }
 
-.halcyon-home {
-  max-width: 1100px;
-  margin: 0 auto;
-}
+  .main-content h1 {
+    font-size: 2rem;
+  }
 
-.halcyon-home-inner {
-  position: relative;
-  padding: 2.5rem 3rem;
-  background:
-    radial-gradient(ellipse at 15% 10%, rgba(255,255,255,0.19), transparent 45%),
-    radial-gradient(ellipse at 90% 85%, rgba(92,57,30,0.13), transparent 50%),
-    linear-gradient(135deg, #dfcfad, #c9b58e 55%, #d8c6a1);
-  border: 1px solid #9b8055;
-  box-shadow:
-    inset 0 0 35px rgba(75, 48, 25, 0.16),
-    0 12px 35px rgba(0, 0, 0, 0.5);
-}
-
-/* Decorative inner frame */
-
-.halcyon-home-inner::before {
-  content: "";
-  position: absolute;
-  inset: 12px;
-  border: 1px solid rgba(104, 76, 43, 0.35);
-  pointer-events: none;
-}
-
-/* Homepage title */
-
-.halcyon-home h1 {
-  text-align: center;
-  font-size: clamp(2.8rem, 7vw, 5rem);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  border-bottom: none;
-  margin: 2rem 0 1.5rem;
-  padding-bottom: 0.5rem;
-  color: #35251b;
-  text-shadow: 1px 2px 1px rgba(255,255,255,0.25);
-}
-
-/* Introductory quotation */
-
-.halcyon-home blockquote {
-  max-width: 750px;
-  margin: 2rem auto;
-  text-align: center;
-  border-left: none;
-  border-top: 1px solid rgba(104, 76, 43, 0.45);
-  border-bottom: 1px solid rgba(104, 76, 43, 0.45);
-  background: transparent;
-  padding: 1.5rem;
-  font-size: 1.15rem;
-}
-
-/* Section heading */
-
-.halcyon-home h2 {
-  text-align: center;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  font-size: 1.5rem;
-  margin-top: 3.5rem;
-  padding-bottom: 1rem;
-}
-
-/* Individual category headings */
-
-.halcyon-home h3 {
-  color: #563b29;
-  font-size: 1.35rem;
-  letter-spacing: 0.07em;
-  border-bottom: 1px solid rgba(104, 76, 43, 0.35);
-  padding-bottom: 0.65rem;
-  margin-top: 2.5rem;
-}
-
-/* Category descriptions */
-
-.halcyon-home h3 + p {
-  line-height: 1.8;
-  color: #493a2c;
-}
-
-/* Category links */
-
-.halcyon-home a {
-  color: #71332f;
-  font-weight: bold;
-  border-bottom: 1px solid rgba(113, 51, 47, 0.4);
-}
-
-.halcyon-home a:hover {
-  color: #a04b3e;
-}
-
-/* Closing text */
-
-.halcyon-home > p:last-child {
-  text-align: center;
-  margin-top: 3rem;
-  font-style: italic;
-  color: #6b5138;
+  .main-content table {
+    display: block;
+    overflow-x: auto;
+  }
 }
