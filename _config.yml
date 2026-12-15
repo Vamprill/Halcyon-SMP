@@ -1,8 +1,17 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Halcyon Wiki
+description: The unofficially mysterious, officially documented world of Halcyon.
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://vamprill.github.io
+baseurl: /Halcyon-SMP
+
+color_scheme: dark
+
+search_enabled: true
+heading_anchors: true
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Halcyon SMP: https://github.com/Vamprill/Halcyon-SMP
+
+nav_sort: case_insensitive
+
