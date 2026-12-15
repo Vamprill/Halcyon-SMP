@@ -1,9 +1,63 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+</head>
 
-<div class="halcyon-home">
-  <div class="halcyon-home-inner">
-    {{ content }}
+<body class="halcyon-site">
+
+  <div class="halcyon-frame">
+
+    <header class="halcyon-header">
+      <div class="halcyon-header-credit">AN ACCOUNT OF THE WORLD OF HALCYON</div>
+      <div class="halcyon-header-small">WELCOME, TRAVELLER</div>
+      <h1>HALCYON</h1>
+      <div class="halcyon-header-subtitle">A RECORD OF THE LANDS, THEIR HISTORY AND INHABITANTS</div>
+    </header>
+
+    <nav class="halcyon-navigation">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/characters/' | relative_url }}">The Bellators</a>
+      <a href="{{ '/locations/' | relative_url }}">Locations</a>
+      <a href="{{ '/history/' | relative_url }}">History</a>
+      <a href="{{ '/artefacts/' | relative_url }}">Artefacts</a>
+    </nav>
+
+    <main class="halcyon-main">
+
+      <section class="halcyon-artwork">
+        <div class="halcyon-artwork-placeholder">
+          <span>HALCYON</span>
+          <small>ILLUSTRATION TO BE PLACED HERE</small>
+        </div>
+      </section>
+
+      <section class="halcyon-information">
+
+        <div class="halcyon-section-heading">
+          <span class="halcyon-number">I</span>
+          <div>
+            <h2>Welcome to Halcyon</h2>
+            <span class="halcyon-subheading">A world waiting to be uncovered</span>
+          </div>
+        </div>
+
+        {{ content }}
+
+      </section>
+
+    </main>
+
+    <footer class="halcyon-footer">
+      <span>THE HALCYON RECORDS</span>
+      <span>EST. IN THE UNKNOWN</span>
+    </footer>
+
   </div>
-</div>
+
+</body>
+</html>
