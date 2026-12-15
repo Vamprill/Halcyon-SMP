@@ -1,3 +1,9 @@
+---
+title: Home
+layout: home
+nav_exclude: true
+---
+
 <div class="halcyon-banner">
   <div class="halcyon-banner-overlay">
     <h1>HALCYON</h1>
