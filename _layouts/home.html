@@ -1,58 +1,53 @@
+
 ---
 layout: default
 ---
 
 <div class="halcyon-home">
-
   <div class="halcyon-frame">
 
     <header class="halcyon-header">
-      <div class="halcyon-header-credit">AN ACCOUNT OF THE WORLD OF HALCYON</div>
       <div class="halcyon-header-welcome">WELCOME, TRAVELLER</div>
       <h1>HALCYON</h1>
+      <span class="halcyon-header-credit">AN ACCOUNT OF THE WORLD OF HALCYON</span>
     </header>
 
     <nav class="halcyon-navigation">
-      <a href="{{ '/' | relative_url }}">Home</a>
       <a href="{{ '/characters/' | relative_url }}">The Bellators</a>
       <a href="{{ '/locations/' | relative_url }}">Locations</a>
       <a href="{{ '/history/' | relative_url }}">History</a>
       <a href="{{ '/artefacts/' | relative_url }}">Artefacts</a>
     </nav>
 
-    <main class="halcyon-columns">
-
+    <main class="halcyon-main">
       <div class="halcyon-artwork">
-        <div class="halcyon-artwork-caption">
+        <div class="halcyon-artwork-label">
           <span>THE WORLD OF</span>
           <strong>HALCYON</strong>
         </div>
       </div>
 
-      <section class="halcyon-editorial">
-
-        <div class="halcyon-editorial-heading">
-          <span class="halcyon-index">I</span>
-          <div>
-            <h2>Welcome to Halcyon</h2>
-            <span class="halcyon-subtitle">A world waiting to be uncovered</span>
+      <div class="halcyon-editorial">
+        <section class="halcyon-introduction">
+          <div class="halcyon-section-heading">
+            <span class="halcyon-number">I</span>
+            <div>
+              <h2>Welcome to Halcyon</h2>
+              <span class="halcyon-subtitle">A world waiting to be uncovered</span>
+            </div>
           </div>
-        </div>
-
-        <div class="halcyon-editorial-content">
-          {{ content }}
-        </div>
-
-      </section>
-
+          <div class="halcyon-section-content">
+            {{ content }}
+          </div>
+        </section>
+      </div>
     </main>
 
     <footer class="halcyon-footer">
       <span>THE HALCYON RECORDS</span>
       <span>AN ONGOING ACCOUNT</span>
-      <div class="halcyon-footer-numbers">I. &nbsp; II. &nbsp; III. &nbsp; IV.</div>
+      <div class="halcyon-footer-numbers">I. &nbsp;&nbsp; II. &nbsp;&nbsp; III. &nbsp;&nbsp; IV.</div>
     </footer>
 
   </div>
-
 </div>
