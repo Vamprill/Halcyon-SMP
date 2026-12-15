@@ -1,0 +1,165 @@
+
+/* ==========================================
+   HALCYON — GOTHIC ARCHIVE
+   Main visual foundation
+   ========================================== */
+
+:root {
+  --halcyon-ink: #171513;
+  --halcyon-dark: #211c19;
+  --halcyon-stone: #302923;
+  --halcyon-paper: #d2c09b;
+  --halcyon-paper-light: #e2d3b4;
+  --halcyon-gold: #a58a58;
+  --halcyon-red: #71332f;
+  --halcyon-text: #30271e;
+}
+
+/* Main website */
+
+body {
+  background-color: var(--halcyon-ink);
+  color: #d2c5ad;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Main content */
+
+.main-content {
+  color: var(--halcyon-text);
+  background-color: var(--halcyon-paper);
+  background-image:
+    linear-gradient(
+      rgba(210, 192, 155, 0.94),
+      rgba(210, 192, 155, 0.94)
+    );
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.55);
+  padding: 3rem;
+}
+
+/* Headings */
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #302319;
+  letter-spacing: 0.04em;
+}
+
+.main-content h1 {
+  font-size: 2.6rem;
+  border-bottom: 1px solid var(--halcyon-gold);
+  padding-bottom: 1rem;
+}
+
+.main-content h2 {
+  border-bottom: 1px solid rgba(80, 55, 30, 0.35);
+  padding-bottom: 0.5rem;
+  margin-top: 2.5rem;
+}
+
+/* Sidebar */
+
+.side-bar {
+  background-color: #191613;
+  border-right: 1px solid #594832;
+}
+
+.site-title {
+  color: #c7ad7b !important;
+  font-family: Georgia, serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nav-list-link {
+  color: #c7b99f !important;
+  font-family: Georgia, serif;
+}
+
+.nav-list-link:hover,
+.nav-list-link.active {
+  color: #d2ae70 !important;
+  background-color: #302720;
+}
+
+/* Header */
+
+.site-header {
+  background-color: #191613;
+  border-bottom: 1px solid #594832;
+}
+
+.search-input {
+  background-color: #29231e !important;
+  color: #e0d1b6 !important;
+  border: 1px solid #594832 !important;
+}
+
+/* Links */
+
+.main-content a {
+  color: #71332f;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(113, 51, 47, 0.35);
+}
+
+.main-content a:hover {
+  color: #a04b3e;
+}
+
+/* Tables */
+
+.main-content table {
+  border-collapse: collapse;
+  width: 100%;
+  background: rgba(65, 45, 27, 0.05);
+}
+
+.main-content th {
+  background-color: #403126;
+  color: #e0d1b6;
+}
+
+.main-content td,
+.main-content th {
+  border: 1px solid rgba(80, 55, 30, 0.4);
+  padding: 0.8rem;
+}
+
+/* Blockquotes */
+
+.main-content blockquote {
+  border-left: 3px solid var(--halcyon-red);
+  background: rgba(80, 50, 35, 0.08);
+  padding: 1rem 1.5rem;
+  font-style: italic;
+}
+
+/* Buttons */
+
+.btn {
+  background-color: #30251d !important;
+  color: #d2c09b !important;
+  border: 1px solid #a58a58 !important;
+}
+
+.btn:hover {
+  background-color: #71332f !important;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171513;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #65513a;
+  border-radius: 2px;
+}
