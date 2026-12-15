@@ -163,3 +163,116 @@ body {
   background: #65513a;
   border-radius: 2px;
 }
+
+
+/* ==========================================
+   HALCYON — HOMEPAGE DESIGN
+   ========================================== */
+
+/* Give the homepage its own proportions */
+
+.halcyon-home {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.halcyon-home-inner {
+  position: relative;
+  padding: 2.5rem 3rem;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(255,255,255,0.19), transparent 45%),
+    radial-gradient(ellipse at 90% 85%, rgba(92,57,30,0.13), transparent 50%),
+    linear-gradient(135deg, #dfcfad, #c9b58e 55%, #d8c6a1);
+  border: 1px solid #9b8055;
+  box-shadow:
+    inset 0 0 35px rgba(75, 48, 25, 0.16),
+    0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* Decorative inner frame */
+
+.halcyon-home-inner::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(104, 76, 43, 0.35);
+  pointer-events: none;
+}
+
+/* Homepage title */
+
+.halcyon-home h1 {
+  text-align: center;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border-bottom: none;
+  margin: 2rem 0 1.5rem;
+  padding-bottom: 0.5rem;
+  color: #35251b;
+  text-shadow: 1px 2px 1px rgba(255,255,255,0.25);
+}
+
+/* Introductory quotation */
+
+.halcyon-home blockquote {
+  max-width: 750px;
+  margin: 2rem auto;
+  text-align: center;
+  border-left: none;
+  border-top: 1px solid rgba(104, 76, 43, 0.45);
+  border-bottom: 1px solid rgba(104, 76, 43, 0.45);
+  background: transparent;
+  padding: 1.5rem;
+  font-size: 1.15rem;
+}
+
+/* Section heading */
+
+.halcyon-home h2 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 1.5rem;
+  margin-top: 3.5rem;
+  padding-bottom: 1rem;
+}
+
+/* Individual category headings */
+
+.halcyon-home h3 {
+  color: #563b29;
+  font-size: 1.35rem;
+  letter-spacing: 0.07em;
+  border-bottom: 1px solid rgba(104, 76, 43, 0.35);
+  padding-bottom: 0.65rem;
+  margin-top: 2.5rem;
+}
+
+/* Category descriptions */
+
+.halcyon-home h3 + p {
+  line-height: 1.8;
+  color: #493a2c;
+}
+
+/* Category links */
+
+.halcyon-home a {
+  color: #71332f;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(113, 51, 47, 0.4);
+}
+
+.halcyon-home a:hover {
+  color: #a04b3e;
+}
+
+/* Closing text */
+
+.halcyon-home > p:last-child {
+  text-align: center;
+  margin-top: 3rem;
+  font-style: italic;
+  color: #6b5138;
+}
