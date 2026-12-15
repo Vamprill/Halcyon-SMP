@@ -1,22 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | default: site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-</head>
+---
+layout: default
+---
 
-<body class="halcyon-site">
+<div class="halcyon-home">
 
   <div class="halcyon-frame">
 
     <header class="halcyon-header">
       <div class="halcyon-header-credit">AN ACCOUNT OF THE WORLD OF HALCYON</div>
-      <div class="halcyon-header-small">WELCOME, TRAVELLER</div>
+      <div class="halcyon-header-welcome">WELCOME, TRAVELLER</div>
       <h1>HALCYON</h1>
-      <div class="halcyon-header-subtitle">A RECORD OF THE LANDS, THEIR HISTORY AND INHABITANTS</div>
     </header>
 
     <nav class="halcyon-navigation">
@@ -27,26 +20,28 @@
       <a href="{{ '/artefacts/' | relative_url }}">Artefacts</a>
     </nav>
 
-    <main class="halcyon-main">
+    <main class="halcyon-columns">
 
-      <section class="halcyon-artwork">
-        <div class="halcyon-artwork-placeholder">
-          <span>HALCYON</span>
-          <small>ILLUSTRATION TO BE PLACED HERE</small>
+      <div class="halcyon-artwork">
+        <div class="halcyon-artwork-caption">
+          <span>THE WORLD OF</span>
+          <strong>HALCYON</strong>
         </div>
-      </section>
+      </div>
 
-      <section class="halcyon-information">
+      <section class="halcyon-editorial">
 
-        <div class="halcyon-section-heading">
-          <span class="halcyon-number">I</span>
+        <div class="halcyon-editorial-heading">
+          <span class="halcyon-index">I</span>
           <div>
             <h2>Welcome to Halcyon</h2>
-            <span class="halcyon-subheading">A world waiting to be uncovered</span>
+            <span class="halcyon-subtitle">A world waiting to be uncovered</span>
           </div>
         </div>
 
-        {{ content }}
+        <div class="halcyon-editorial-content">
+          {{ content }}
+        </div>
 
       </section>
 
@@ -54,10 +49,10 @@
 
     <footer class="halcyon-footer">
       <span>THE HALCYON RECORDS</span>
-      <span>EST. IN THE UNKNOWN</span>
+      <span>AN ONGOING ACCOUNT</span>
+      <div class="halcyon-footer-numbers">I. &nbsp; II. &nbsp; III. &nbsp; IV.</div>
     </footer>
 
   </div>
 
-</body>
-</html>
+</div>
