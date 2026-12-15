@@ -1,9 +1,3 @@
----
-title: Home
-layout: home
-nav_exclude: true
----
-
 <div class="halcyon-banner">
   <div class="halcyon-banner-overlay">
     <span class="halcyon-banner-subtitle">A WORLD WAITING TO BE UNCOVERED</span>
@@ -43,12 +37,6 @@ Records of biomes, environments, regions and notable places throughout the world
 What came before. Discover the events, conditions and history of Halcyon before its lands became habitable.
 
 [Browse history →](history/)
-
-### IV. History
-
-Historical accounts, significant events, timelines and records of the past.
-
-[Explore the history →](history/)
 
 ### IV. Artefacts
 
